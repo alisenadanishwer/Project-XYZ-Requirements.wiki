@@ -18,3 +18,6 @@ Sample Requirements: Library Management System
 * NFR02: The system shall respond to user queries within 2 seconds.
 * NFR03: The system shall support up to 100 concurrent users.
 * NFR04 (optional): The system interface should be mobile-friendly.
+
+
+![image](https://github.com/user-attachments/assets/88506765-3e8a-4d49-8342-43e322dffa85)
